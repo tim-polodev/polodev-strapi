@@ -1,0 +1,10 @@
+# Gitleaks configuration for generated, gitignored Strapi artifacts.
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Generated Strapi build/client artifacts are not source files and contain false-positive high-entropy asset names."
+paths = [
+  '''(^|/)dist/''',
+  '''(^|/)\.strapi/''',
+]
